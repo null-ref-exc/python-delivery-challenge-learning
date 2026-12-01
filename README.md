@@ -7,4 +7,4 @@
 
 После deployment сайт доступен на GitHub Pages:
 
-<https://null-ref-exc.github.io/python-delivery-challenge-learning/lab/index.html>
+<https://null-ref-exc.github.io/python-delivery-challenge-learning/lab/index.html?path=01_learning_python_v2.ipynb>

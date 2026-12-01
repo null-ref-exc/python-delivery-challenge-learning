@@ -9,6 +9,12 @@
     "federated_extensions": [
       {
         "extension": "./extension",
+        "load": "static/remoteEntry.83856cd0a08d728a.js",
+        "name": "@jupyter-notebook/lab-extension",
+        "style": "./style"
+      },
+      {
+        "extension": "./extension",
         "load": "static/remoteEntry.35b6c65bd99dab37b910.js",
         "name": "@jupyter-widgets/jupyterlab-manager"
       },

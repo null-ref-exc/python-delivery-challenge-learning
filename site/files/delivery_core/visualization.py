@@ -2,11 +2,17 @@
 
 import matplotlib.pyplot as plt
 
-from .scoring import evaluate_routes
+from .simulator import simulate
 
 
-def visualize(couriers, tasks, routes):
-    stats = evaluate_routes({"couriers": couriers, "tasks": tasks}, routes)
+def visualize(couriers, tasks=None, routes=None):
+    if isinstance(couriers, dict) and tasks is None:
+        result = couriers
+        row = result["scenarios"][0] if "scenarios" in result else result
+        if not row.get("ok", True):
+            raise ValueError(row.get("error", "Некорректное решение."))
+        couriers, tasks, routes = row["couriers"], row["tasks"], row["routes"]
+    stats = simulate(couriers, tasks, routes)
     by_id = {task["id"]: task for task in tasks}
     fig, (ax, panel) = plt.subplots(1, 2, figsize=(12, 6), gridspec_kw={"width_ratios": [2, 1]})
     ax.scatter([task["x"] for task in tasks], [task["y"] for task in tasks], c="#64748b", s=28)
@@ -26,7 +32,7 @@ def visualize(couriers, tasks, routes):
     ax.set_aspect("equal", adjustable="datalim")
     ax.grid(alpha=.2)
     panel.axis("off")
-    panel.set_title(f'Makespan: {stats["makespan"]}\nScore: {stats["score"]:.2f}', loc="left")
+    panel.set_title(f'Makespan: {stats["makespan"]}', loc="left")
     panel.table(cellText=rows, colLabels=["Курьер", "Заказов", "Время"], loc="center")
     fig.tight_layout()
     return fig
