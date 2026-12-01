@@ -9,12 +9,6 @@
     "federated_extensions": [
       {
         "extension": "./extension",
-        "load": "static/remoteEntry.83856cd0a08d728a.js",
-        "name": "@jupyter-notebook/lab-extension",
-        "style": "./style"
-      },
-      {
-        "extension": "./extension",
         "load": "static/remoteEntry.35b6c65bd99dab37b910.js",
         "name": "@jupyter-widgets/jupyterlab-manager"
       },
@@ -309,7 +303,7 @@
     "litePluginSettings": {
       "@jupyterlite/pyodide-kernel-extension:kernel": {
         "pipliteUrls": [
-          "./pypi/all.json?sha256=adf863339105009348015df7bf80fdee0771b54d426325c00f397413421442bd",
+          "./pypi/all.json?sha256=5efc7659d0cc6dc7b78dd2c7dfe99564ccbab83efce1dd0cb73be1cef797ea96",
           "./extensions/@jupyterlite/pyodide-kernel-extension/static/pypi/all.json?sha256=6428e372c283ca4b67a641295c5d9c8abeed5cf341b24ffe41b313fcdcaf9be4"
         ]
       }
