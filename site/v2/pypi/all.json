@@ -1,0 +1,28 @@
+{
+  "ipywidgets": {
+    "releases": {
+      "8.1.7": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "77826595c8735fcc6138a53ce388b7ff",
+            "sha256": "764f2602d25471c213919b8a1997df04bef869251db4ca8efba1b76b1bd9f7bb"
+          },
+          "downloads": -1,
+          "filename": "ipywidgets-8.1.7-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "77826595c8735fcc6138a53ce388b7ff",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.7",
+          "size": 139806,
+          "upload_time": "2026-11-30T23:03:07Z",
+          "upload_time_iso_8601": "2026-11-30T23:03:07Z",
+          "url": "./ipywidgets-8.1.7-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  }
+}

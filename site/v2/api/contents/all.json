@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-01T02:15:10.200949Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T02:06:31.060852Z",
+      "mimetype": null,
+      "name": "01_learning_python_v2.ipynb",
+      "path": "01_learning_python_v2.ipynb",
+      "size": 44407,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-01T02:15:10.208950Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T02:15:10.208950Z",
+      "mimetype": null,
+      "name": "delivery_core",
+      "path": "delivery_core",
+      "size": null,
+      "type": "directory",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-01T02:15:10.201949Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-01T02:15:10.201949Z",
+  "mimetype": null,
+  "name": "",
+  "path": "",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
